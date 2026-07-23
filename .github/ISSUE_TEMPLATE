@@ -1,36 +1,85 @@
 <!-- Please use this template while reporting an issue, providing as much information as possible. Failure to do so may result in a delayed response. Thank you! -->
 
-**Description of problem:**
+## Description
+<!-- Clearly describe the problem you're experiencing -->
 
 
-**The exact command to reproduce the issue**:
+## Steps to Reproduce
+<!-- Provide the exact command or steps to reproduce the issue -->
+1. 
+2. 
+3. 
+
+## Expected Behavior
+<!-- What did you expect to happen? -->
 
 
-**The full output of the command that failed**:
+## Actual Behavior
+<!-- What actually happened? Include any error messages or output -->
 <details>
+<summary>Full command output</summary>
 
-**Expected results:**
-<details>
-
-
-**Mandatory info:**
-**- The output of the `gluster volume info` command**:
-
-**- The output of the `gluster volume status` command**:
-
-**- The output of the `gluster volume heal` command**:
-
-**- Provide logs present on following locations of client and server nodes -
-/var/log/glusterfs/
-
-**- Is there any crash ? Provide the backtrace and coredump
-
-
-**Additional info:**
+```
+<!-- Paste output here -->
+```
 
 </details>
 
-**- The operating system / glusterfs version**:
+## Environment Information
+<!-- Please provide the following details -->
 
-**Note: Please hide any confidential data which you don't want to share in public like IP address, file name, hostname or any other configuration**
+- **Operating System:**
+- **GlusterFS Version:**
 
+## Diagnostic Information
+<!-- Run and include the output of these commands -->
+
+<details>
+<summary>Gluster Volume Info</summary>
+
+```
+gluster volume info
+```
+
+</details>
+
+<details>
+<summary>Gluster Volume Status</summary>
+
+```
+gluster volume status
+```
+
+</details>
+
+<details>
+<summary>Gluster Volume Heal</summary>
+
+```
+gluster volume heal <VOLNAME> info
+```
+
+</details>
+
+<details>
+<summary>Logs</summary>
+
+Please provide relevant logs from `/var/log/glusterfs/` on client and server nodes.
+
+</details>
+
+<details>
+<summary>Crash Information (if applicable)</summary>
+
+If a crash occurred, please provide:
+- Backtrace
+- Coredump file location
+
+</details>
+
+## Additional Information
+<!-- Any other relevant information, configurations, or context -->
+
+---
+
+**⚠️ Security Note:** Please hide confidential data (IP addresses, hostnames, file paths, credentials) before submitting.
